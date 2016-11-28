@@ -1,0 +1,1 @@
+We use [Slick](https://github.com/kenwheeler/slick/) to represent recommendation result.
