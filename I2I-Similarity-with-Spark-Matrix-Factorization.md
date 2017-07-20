@@ -33,7 +33,7 @@ Most of I2I similarity based method are filters, which filter out unqualified it
 
 * we apply [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS) to generate I2I recommendation model and parameters could see as bellows for reasonable result.
   * rank - `> 60`, 100 with better result, 
-
+  * lambda - `[1e-3, 1e-2, 1e-1]` 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
 * [Using Machine Learning on Compute Engine to Make Product Recommendations](https://cloud.google.com/solutions/recommendations-using-machine-learning-on-compute-engine)
