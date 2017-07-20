@@ -27,20 +27,20 @@
 #### Why we needs Matrix Factorization?
 * Most of similarity based methods are filters, which filter out unqualified items from the co-occurrence list.  
   e.g. i1 => [i4] or none, i2 => [i4], [i5], [i4, i5] or none
-* Item-item similarity can be derived from matrix factorization even they doesn't co-occurrence in training set.  
+* In matrix factorization, item-item similarity can be generated even they doesn't co-occurrence in training set.  
   e.g. i1 => [i2, i3] or [i5]
 
 #### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
 ```
 val model = new ALS()
     .setRank(rank)
-    .setIterations(nItr)
+    .setIterations(iterations)
     .setLambda(lambda)
     .setImplicitPrefs(true)
     .run(i2i_rating) 
 ```
 * Parameters 
-  * rank - `> 60`, 100 with better result
+  * rank - `> 60`, `100` with better result
   * lambda - `[1e-3, 1e-2, 1e-1]` 
   * iterations - `[10, 20]`, no more than 20 due to introduction of `java.lang.StackOverflowError`
 ## Reference
