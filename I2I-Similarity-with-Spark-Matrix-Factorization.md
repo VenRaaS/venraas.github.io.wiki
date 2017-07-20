@@ -28,7 +28,7 @@
 
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
-The most I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.
+Most of I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.
 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
