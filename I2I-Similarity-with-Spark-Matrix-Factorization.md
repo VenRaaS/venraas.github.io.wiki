@@ -31,7 +31,8 @@
 #### Why we needs Matrix Factorization?
 Most of I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.
 
-* we apply [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS) to generate I2I recommendation model and parameters could see as bellows for reasonable result.
+#### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS) 
+* Parameters 
   * rank - `> 60`, 100 with better result
   * lambda - `[1e-3, 1e-2, 1e-1]` 
   * iterations - `[10, 20]`, no more than 20 due to introduction of `java.lang.StackOverflowError`
