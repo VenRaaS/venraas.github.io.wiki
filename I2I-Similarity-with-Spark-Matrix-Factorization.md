@@ -19,15 +19,14 @@
 
 ## I2I Matrix
 * Item-item co-occurrence matrix is calculated from matrix transpose * itslef.
-* I2I matrix is also able to be computed by self-join SQL.
+* I2I matrix (i2i_rating) is also able to be computed by self-join SQL.
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtS2VZLXFuWnQxWlE)
 
-
-
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
-Most of I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.
+* Most of I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.  
+  e.g. i1 => [i4], i2 => [i4], [i5] or [i4, i5]
 
 #### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
 ```
