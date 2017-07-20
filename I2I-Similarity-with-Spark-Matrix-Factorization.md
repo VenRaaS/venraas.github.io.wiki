@@ -25,8 +25,10 @@
 
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
-* Most of I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.  
-  e.g. i1 => [i4], i2 => [i4], [i5] or [i4, i5]
+* Most of item similarity based method are filters, which filter out unqualified items from the co-occurrence list.  
+  e.g. i1 => [i4] or none, i2 => [i4], [i5], [i4, i5] or none
+* Item-item similarity can be derived from matrix factorization even they doesn't co-occurrence in training set.
+  e.g. i1 => [i2, i3], [i5] or ...
 
 #### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
 ```
