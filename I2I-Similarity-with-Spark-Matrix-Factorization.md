@@ -18,7 +18,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtS3FRQ0RxTlo5YTg)
 
 ## I2I Matrix
-* Item-item co-occurrence matrix is calculated from matrix transpose * itslef.
+* Item-item co-occurrence matrix is calculated from matrix transpose * itself.
 * I2I matrix (i2i_rating) is also able to be computed by self-join SQL.
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtS2VZLXFuWnQxWlE)
