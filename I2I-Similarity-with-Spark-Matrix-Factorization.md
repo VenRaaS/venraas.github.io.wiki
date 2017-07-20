@@ -18,7 +18,7 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtS3FRQ0RxTlo5YTg)
 
 ## I2I Matrix
-* Item-item co-occurrence matrix is calculated from self inner production
+* Item-item co-occurrence matrix is calculated from self inner product.
 * I2I matrix is also able to be computed by self-join SQL.
 
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtS2VZLXFuWnQxWlE)
