@@ -41,7 +41,9 @@ val model = new ALS()
 ```
 * Parameters 
   * rank - `> 60`, `100` with better result
-  * lambda - `[1e-3, 1e-2, 1e-1]` 
+  * lambda - `[1e-3, 1e-2, 1e-1]`, 
+    * the higher the lambda, the lower the overfitting but the lose accuracy (greater the bias).
+    * small RMSE is always made up of the higher rank and lower lambda.
   * iterations - `[10, 20]`, no more than 20 due to introduction of `java.lang.StackOverflowError`
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
