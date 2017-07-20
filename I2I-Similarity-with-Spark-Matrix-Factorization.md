@@ -30,6 +30,9 @@
 * In matrix factorization, item-item similarity can be generated even they doesn't co-occurrence in training set.  
   e.g. i1 => [i2, i3] or [i5]
 
+#### Input 
+* Item-item co-occurrence matrix (i2i_rating) without value normalization.
+
 #### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
 ```
 val model = new ALS()
