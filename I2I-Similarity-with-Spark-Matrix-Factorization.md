@@ -17,14 +17,10 @@
 
 * User-item matrix **R**, which is derived from the raw log.
 
-|    | i1 | i2 | i3 | i4 | i5 |
-|----|----|----|----|----|----|
-| u1 |1   |2   |    |2   |    |
-| u2 |    |    |1   |2   |1   |
-| u3 |    |1   |    |1   |1   |
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtS3FRQ0RxTlo5YTg)
 
 ## I2I Matrix
-
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtS2VZLXFuWnQxWlE)
 
 
 
