@@ -1,20 +1,23 @@
 ## U2I Matrix
-* Raw weblog 
+* Raw weblog.
 ```
   (u1, i1)
   (u1, i2)
   (u1, i2)
-  (u1, i1)
-  (u1, i1)
-  (u1, i1)
-  (u1, i1)
-  (u1, i1)
+  (u1, i4)
+  (u1, i4)
+  (u2, i4)
+  (u2, i4)
+  (u3, i2)
+  (u3, i4)
+  (u3, i5)
 ```
 
-* 
+* User-item matrix comes from raw log.
+
 |   | i1 | i2 | i3 | i4 | i5 |
 |----|----|----|----|----|----|
-| u1 |1   |2   |    |1   |    |
+| u1 |1   |2   |    |2   |    |
 | u2 |    |    |    |2   |1   |
 | u3 |    |1   |    |1   |1   |
 
