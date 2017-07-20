@@ -24,6 +24,8 @@
 ## I2I Matrix
 ![img](http://www.sciweavers.org/tex2img.php?eq=%20R%5E%7BT%7DR%3D&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
+* I2I matrix is able to be compute by self-join SQL.
+
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
 The most I2I similarity based method are filters, which filter out unqualified items from the co-occurrence list.
