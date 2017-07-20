@@ -1,4 +1,12 @@
 ## U2I Matrix
+
+|   | i1 | i2 | i3 | i4 | i5 |
+|----|----|----|----|----|----|
+| u1 |1   |1   |    |1   |    |
+| u2 |    |    |    |1   |1   |
+| u3 |    |1   |    |1   |1   |
+
+
 ## I2I Matrix
 ## Matrix Factorization
 ## Reference
