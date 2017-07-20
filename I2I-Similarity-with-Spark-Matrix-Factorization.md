@@ -13,7 +13,7 @@
   (u3, i5)
 ```
 
-* User-item matrix **R**, which comes from raw log.
+* User-item matrix **R**, which is derived from the raw log.
 
 |   | i1 | i2 | i3 | i4 | i5 |
 |----|----|----|----|----|----|
