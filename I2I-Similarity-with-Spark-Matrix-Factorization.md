@@ -17,16 +17,18 @@
 
 * User-item matrix **R**, which is derived from the raw log.
 
-|   | i1 | i2 | i3 | i4 | i5 |
+|    | i1 | i2 | i3 | i4 | i5 |
 |----|----|----|----|----|----|
 | u1 |1   |2   |    |2   |    |
 | u2 |    |    |1   |2   |1   |
 | u3 |    |1   |    |1   |1   |
 
 ## I2I Matrix
-![img](http://www.sciweavers.org/tex2img.php?eq=%20R%5E%7BT%7DR%3D&bc=White&fc=Black&im=png&fs=12&ff=arev&edit=0)
 
-* I2I matrix is able to be compute by self-join SQL.
+
+
+
+* I2I matrix is able to be computed by self-join SQL.
 
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
