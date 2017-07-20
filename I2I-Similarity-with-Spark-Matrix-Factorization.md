@@ -21,6 +21,8 @@
 | u2 |    |    |    |2   |1   |
 | u3 |    |1   |    |1   |1   |
 
+
+
 ## I2I Matrix
 ## Matrix Factorization
 ## Reference
