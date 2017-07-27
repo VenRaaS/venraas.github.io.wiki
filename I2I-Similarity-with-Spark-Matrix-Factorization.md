@@ -47,6 +47,7 @@ val model = new ALS()
 ```
 * Parameters 
   * **rank** (**most impact factor**) - `> 60`, `100` with the better result 
+  * alpha - `>1, [1e1, 1e2, 1e3]`
   * lambda - `[1e-3, 1e-2, 1e-1]`, 
     * the higher the lambda, the lower the overfitting but the lose accuracy (greater the bias).
     * small RMSE is always made up of the higher rank and lower lambda.
