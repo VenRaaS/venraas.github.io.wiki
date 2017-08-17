@@ -21,7 +21,7 @@
 * Item-item co-occurrence matrix is calculated from matrix transpose * itself.
 * I2I matrix (i2i_rating) is also able to be computed by self-join SQL.
 
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtS2VZLXFuWnQxWlE)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtSHM5YjJkLWxHc2c)
 
 ## Matrix Factorization
 #### Why we needs Matrix Factorization?
