@@ -24,6 +24,9 @@
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtSHM5YjJkLWxHc2c)
 
 ## Matrix Factorization
+#### Concept
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtQ0JOX05zZVQ1OVE)
+
 #### Why we needs Matrix Factorization?
 * Most of similarity based methods are filters, e.g. association rule, LLR, cosine similarity, and etc., which filter out unqualified items from the co-occurrence list.  
   e.g. i1 => [i4] or none, i2 => [i4], [i5], [i4, i5] or none
