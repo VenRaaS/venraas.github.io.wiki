@@ -25,7 +25,7 @@
 
 ## Matrix Factorization
 #### Concept
-![](https://drive.google.com/uc?id=0B78KhWqVkVmtQ0JOX05zZVQ1OVE)
+![](https://drive.google.com/uc?id=0B78KhWqVkVmtRDZVU18xal9GTG8)
 
 #### Why we needs Matrix Factorization?
 * Most of similarity based methods are filters, e.g. association rule, LLR, cosine similarity, and etc., which filter out unqualified items from the co-occurrence list.  
@@ -54,7 +54,7 @@ where,
 
 ![](https://latex.codecogs.com/gif.latex?q_i) is an item latent vector, in our case, we could thoght as ![](https://latex.codecogs.com/gif.latex?p_%7Bi%5E%27%7D).
 
-Consider the confidence level of the feedback, we could get the final equation as follows.
+Consider the confidence level of the implicit feedback, we could get the final equation as follows.
 ![](https://latex.codecogs.com/png.latex?%5Cmin_%7Bp%5E*%2Cq%5E*%2Cb%5E*%7D%5Csum_%7B%28u%2Ci%29%5Cin%20k%7Dc_%7Bui%7D%28r_%7Bui%7D-u-b_u-b_i-p_u%5ETq_i%29%5E2&plus;%5Clambda%20%28%5Cleft%5C%7C%20p_u%20%5Cright%5C%7C%5E2&plus;%5Cleft%5C%7C%20q_i%20%5Cright%5C%7C%5E2%20&plus;%20b_u%5E2%20&plus;%20b_i%5E2%29)
 
 ```
