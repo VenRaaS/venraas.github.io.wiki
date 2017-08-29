@@ -39,7 +39,7 @@
 * In order to ensure data quality, the long and short transactions are removed, i.e. `< 3` or `> 50`
 * training set = testing set, for validation conveniently.
 
-#### [Spark ALS](https://spark.apache.org/docs/latest/mllib-collaborative-filtering.html)
+#### [Algorithm - Spark ALS](https://spark.apache.org/docs/latest/mllib-collaborative-filtering.html)
 ```
 val model = new ALS()
     .setImplicitPrefs(implicitPrefs)
