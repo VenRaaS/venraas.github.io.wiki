@@ -39,16 +39,18 @@
 * In order to ensure data quality, the long and short transactions are removed, i.e. `< 3` or `> 50`
 * training set = testing set, for validation conveniently.
 
-#### [Spark ALS](https://spark.apache.org/docs/latest/ml-collaborative-filtering.html)
+#### [Spark ALS](https://spark.apache.org/docs/latest/mllib-collaborative-filtering.html)
 ```
 val model = new ALS()
+    .setImplicitPrefs(implicitPrefs)
     .setRank(rank)
+    .setAlpha(alpha)
     .setIterations(iterations)
     .setLambda(lambda)
-    .setImplicitPrefs(// true or false)
     .run(i2i_rating) 
 ```
-* Parameters 
+* [Parameters](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
+  * **implicitPrefs** -> `true` to use implicit preference
   * **rank**  - `>100` with the better result 
   * **alpha** - `>1, [1e1, 1e2, 1e3]`
   * lambda - `[1e-3, 1e-2, 1e-1]`, 
