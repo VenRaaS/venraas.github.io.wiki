@@ -45,6 +45,8 @@
 
 ![](https://latex.codecogs.com/gif.latex?%5Cmin_%7Bp%5E*%2Cq%5E*%7D%5Csum_%7B%28u%2Ci%29%5Cin%20k%7D%28r_%7Bui%7D-p_u%5ETq_i%29%5E2&plus;%5Clambda%20%28%5Cleft%5C%7C%20p_u%20%5Cright%5C%7C%5E2&plus;%5Cleft%5C%7C%20q_i%20%5Cright%5C%7C%5E2%29)
 
+![](http://latex.codecogs.com/png.latex?%5Chat%7Br%7D_%7Bui%7D%3Dp_u%5ETq_i)
+
 ```
 val model = new ALS()
     .setImplicitPrefs(implicitPrefs)
@@ -64,6 +66,7 @@ val model = new ALS()
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
 
 ## [Experimental Result](https://docs.google.com/spreadsheets/d/13mQ4leXf2mS52EcTPrnMedPLN6KlBSYgmkq5-etm064/edit#gid=525028610)
+
 #### Feature Normalizations
 * [StandardScaler](https://spark.apache.org/docs/latest/ml-features.html#standardscaler)
 * [MinMaxScaler](https://spark.apache.org/docs/latest/ml-features.html#minmaxscaler), [0, 1]
