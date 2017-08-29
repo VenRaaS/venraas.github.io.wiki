@@ -39,7 +39,7 @@
 * In order to ensure data quality, the long and short transactions are removed, i.e. `< 3` or `> 50`
 * training set = testing set, for validation conveniently.
 
-#### [Spark ALS](http://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
+#### [Spark ALS](https://spark.apache.org/docs/latest/ml-collaborative-filtering.html)
 ```
 val model = new ALS()
     .setRank(rank)
