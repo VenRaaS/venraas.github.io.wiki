@@ -57,6 +57,10 @@ val model = new ALS()
     * the higher the lambda, the lower the overfitting but the lose accuracy (greater the bias).
     * small RMSE is always made up of the higher rank and lower lambda.
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
+
+## Experimental Result
+
+
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
 * [Using Machine Learning on Compute Engine to Make Product Recommendations](https://cloud.google.com/solutions/recommendations-using-machine-learning-on-compute-engine)
