@@ -40,6 +40,9 @@
 * training set = testing set, for validation conveniently.
 
 #### [Algorithm - Spark ALS](https://spark.apache.org/docs/latest/mllib-collaborative-filtering.html)
+
+![](https://latex.codecogs.com/png.latex?%5Chat%7Br%7D_%7Bui%7D%3Dq_i%5ETp_u)
+
 ```
 val model = new ALS()
     .setImplicitPrefs(implicitPrefs)
@@ -59,8 +62,6 @@ val model = new ALS()
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
 
 ## [Experimental Result](https://docs.google.com/spreadsheets/d/13mQ4leXf2mS52EcTPrnMedPLN6KlBSYgmkq5-etm064/edit#gid=525028610)
-
-
 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
