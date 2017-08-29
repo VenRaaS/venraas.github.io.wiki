@@ -40,6 +40,8 @@
 * training set = testing set, for validation conveniently.
 
 #### [Algorithm - Spark ALS](https://spark.apache.org/docs/latest/mllib-collaborative-filtering.html)
+For more detail, you are highly recommended to read the the article [Matrix Factorization Techniques for Recommender Systems (MFTRS)](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf). And all equations that are described here also refer from MFTRS.
+
 ![](http://latex.codecogs.com/png.latex?%5Cmin_%7Bp%5E*%2Cq%5E*%7D%5Csum_%7B%28u%2Ci%29%5Cin%20k%7D%28r_%7Bui%7D-%5Chat%7Br%7D_%7Bui%7D%29%5E2&plus;%5Clambda%20%28%5Cleft%5C%7C%20p_u%20%5Cright%5C%7C%5E2&plus;%5Cleft%5C%7C%20q_i%20%5Cright%5C%7C%5E2%29)
 
 where,
@@ -48,13 +50,14 @@ where,
 
 ![](http://latex.codecogs.com/png.latex?r_%7Bui%7D) is the known rating from training data.
 
-![](http://latex.codecogs.com/png.latex?%5Chat%7Br_%7Bui%7D%7D%3Dp_u%5ETq_i) adding biases to expend as ![](http://latex.codecogs.com/png.latex?%5Chat%7Br_%7Bui%7D%7D%3D%5Cmu&plus;b_i&plus;b_u&plus;p_u%5ETq_i)
+![](http://latex.codecogs.com/png.latex?%5Chat%7Br_%7Bui%7D%7D%3Dp_u%5ETq_i).
 
 ![](https://latex.codecogs.com/gif.latex?p_u) is an user latent vector, in our case, we could thought as ![](https://latex.codecogs.com/gif.latex?p_i).
 
 ![](https://latex.codecogs.com/gif.latex?q_i) is an item latent vector, in our case, we could thoght as ![](https://latex.codecogs.com/gif.latex?p_%7Bi%5E%27%7D).
 
-Consider the confidence level of the implicit feedback, we could get the final equation as follows.
+Considers the confidence level of the implicit feedback and refines ![](http://latex.codecogs.com/png.latex?%5Chat%7Br_%7Bui%7D%7D) by adding biases ![](http://latex.codecogs.com/png.latex?%5Chat%7Br_%7Bui%7D%7D%3D%5Cmu&plus;b_i&plus;b_u&plus;p_u%5ETq_i),  
+we could get the final equation as below.
 
 ![](https://latex.codecogs.com/png.latex?%5Cmin_%7Bp%5E*%2Cq%5E*%2Cb%5E*%7D%5Csum_%7B%28u%2Ci%29%5Cin%20k%7Dc_%7Bui%7D%28r_%7Bui%7D-u-b_u-b_i-p_u%5ETq_i%29%5E2&plus;%5Clambda%20%28%5Cleft%5C%7C%20p_u%20%5Cright%5C%7C%5E2&plus;%5Cleft%5C%7C%20q_i%20%5Cright%5C%7C%5E2%20&plus;%20b_u%5E2%20&plus;%20b_i%5E2%29)
 
