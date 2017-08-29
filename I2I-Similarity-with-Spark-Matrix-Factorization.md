@@ -45,7 +45,7 @@ val model = new ALS()
     .setRank(rank)
     .setIterations(iterations)
     .setLambda(lambda)
-    .setImplicitPrefs(true)
+    .setImplicitPrefs(// true or false)
     .run(i2i_rating) 
 ```
 * Parameters 
