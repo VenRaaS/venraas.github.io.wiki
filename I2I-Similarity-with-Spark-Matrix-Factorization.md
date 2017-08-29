@@ -51,9 +51,9 @@ val model = new ALS()
 ```
 * [Parameters](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
   * **implicitPrefs** -> `true` to use implicit preference
-  * **rank**  - `>100` with the better result 
-  * **alpha** - `>1, [1e1, 1e2, 1e3]`
-  * lambda - `[1e-3, 1e-2, 1e-1]`, 
+  * **rank**  - `> 100` with the better result 
+  * **alpha** - `> 1, [1e1, 1e2, 1e3]`
+  * lambda - `[1e-3, 1e-2, 1e-1]`, the regularization parameter
     * the higher the lambda, the lower the overfitting but the lose accuracy (greater the bias).
     * small RMSE is always made up of the higher rank and lower lambda.
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
