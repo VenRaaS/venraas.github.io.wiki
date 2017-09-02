@@ -34,7 +34,7 @@
   e.g. i1 => [i2, i3] or [i5]
 
 #### Input 
-* Item-item co-occurrence matrix (i2i_rating) without value normalization.
+* Item-item co-occurrence matrix (i2i_rating) with standard unit and min-max normalization.
 * ~3.3M item-item records with ~222K items (1 week data).
 * In order to ensure data quality, the long and short transactions are removed, i.e. `< 3` or `> 50`
 * training set = testing set, for validation conveniently.
