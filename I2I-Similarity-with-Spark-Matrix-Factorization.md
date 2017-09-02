@@ -84,6 +84,7 @@ val model = new ALS()
 
 ## [Experimental Result](https://docs.google.com/spreadsheets/d/13mQ4leXf2mS52EcTPrnMedPLN6KlBSYgmkq5-etm064/edit#gid=525028610)
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWlBaVI3Zk5CdFU)
+According experiments, implicit preference with standard unit deviation normalization training data under high alpha low lambda always get the better result.
 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
