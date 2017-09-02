@@ -88,7 +88,7 @@ According experiments, implicit preference with standard unit deviation normaliz
 
 There is an interesting observation from our experiments. 
 The lowest RMSE doesn't always stand for best recommendation list.
-The meaningful recommendation list has low RMSE but not the lowest one.
+So far, the parameter set in terms of the most meaningful recommendation list should be verified manually.
 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
