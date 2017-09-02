@@ -78,13 +78,17 @@ val model = new ALS()
     * small RMSE is always made up of the higher rank and lower lambda.
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
 
-* Feature Normalizations
+* Feature Normalization
   * [StandardScaler](https://spark.apache.org/docs/latest/ml-features.html#standardscaler)
   * [MinMaxScaler](https://spark.apache.org/docs/latest/ml-features.html#minmaxscaler), [0, 1]
 
 ## [Experimental Result](https://docs.google.com/spreadsheets/d/13mQ4leXf2mS52EcTPrnMedPLN6KlBSYgmkq5-etm064/edit#gid=525028610)
 ![](https://drive.google.com/uc?id=0B78KhWqVkVmtcWlBaVI3Zk5CdFU)
 According experiments, implicit preference with standard unit deviation normalization training data under higher rank, higher alpha and low lambda always get the better result.
+
+There is an interesting observation from our experiments. 
+The lowest RMSE doesn't always stand for best recommendation list.
+The meaningful recommendation list has low RMSE but not the lowest one.
 
 ## Reference
 * [MATRIX FACTORIZATION TECHNIQUES FOR RECOMMENDER SYSTEMS](https://datajobs.com/data-science-repo/Recommender-Systems-%5BNetflix%5D.pdf)
