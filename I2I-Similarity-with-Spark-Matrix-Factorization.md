@@ -34,7 +34,7 @@
   e.g. i1 => [i2, i3] or [i5]
 
 #### Input 
-* Item-item co-occurrence matrix (i2i_rating) with standard unit and min-max normalization.
+* Item-item co-occurrence matrix (i2i_rating) with either standard unit deviation or min-max normalization.
 * ~3.3M item-item records with ~222K items (1 week data).
 * In order to ensure data quality, the long and short transactions are removed, i.e. `< 3` or `> 50`
 * training set = testing set, for validation conveniently.
@@ -72,9 +72,9 @@ val model = new ALS()
 * [Parameters](https://spark.apache.org/docs/latest/api/scala/index.html#org.apache.spark.mllib.recommendation.ALS)
   * **implicitPrefs** -> `true` to use implicit preference
   * **rank**  - `> 100` with the better result 
-  * **alpha** - `> 1, [1e1, 1e2, 1e3]`
-  * lambda - `[1e-3, 1e-2, 1e-1]`, the regularization parameter
-    * the higher the lambda, the lower the overfitting but the lose accuracy (greater the bias).
+  * **alpha** - `> 1, [1, 1e1, 1e2, 1e3, 1e4]`
+  * lambda - `[1e-3, 1e-2, 1e-1, 1, 2]`, the regularization parameter
+    * the higher the lambda, the lower the over-fitting but the lose accuracy (greater the bias).
     * small RMSE is always made up of the higher rank and lower lambda.
   * iterations - `[10, 20]`, higher is better and greater than 20 always introduces `java.lang.StackOverflowError`
 
