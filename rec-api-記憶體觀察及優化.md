@@ -9,6 +9,7 @@
 使用 java 的 jstat 工具觀察 rec api (tomcat) 的記憶體使用狀況，觀察 rec api 是否使用過多的記憶體，也觀察 garbage collection 的情形(做一次GC要花多少時間、做完GC是否有正常地將記憶體釋放出來)
 
 附圖 AFTER_GC.JPG 是在 itri 壓測的數據，圖中黃色的地方，在 GC 前 rec api 使用了 19.39G 的記憶體，GC 後變成只使用 2.13G，有正常地在釋放記憶體。
+
 ![](https://trello-attachments.s3.amazonaws.com/59ae2ab4b959ca1e8b836029/599661fc806f6d16d2bee5d2/c7a7a229da7e544548b7c2a44fd14971/AFTER_GC.JPG)
 
 先前版本沒有設定 cache 資料量上限，會造成存太多資料到 rec api 記憶體，導致 rec api 不穩定。
@@ -36,6 +37,7 @@
 }
 
 momo 端 rec api 記憶體狀況(2017/09/26)，參考附圖 20170926_234_GC.PNG
+
 ![](https://trello-attachments.s3.amazonaws.com/59ae2ab4b959ca1e8b836029/599661fc806f6d16d2bee5d2/ef974b48c368e180c47f9fc58d7d3670/20170926_234_GC.PNG)
 
 做完第 381 次 GC，tomcat 取得的記憶體用量為 2.26G，實際使用的記憶體用量為 2.01G
