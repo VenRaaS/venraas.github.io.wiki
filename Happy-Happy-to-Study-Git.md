@@ -25,6 +25,8 @@
 * `git push`
 * `git log -${N} --oneline`
 * `git branch`
+* `git checkout -b 'v1.0'` - create the branch `v1.0` on your local machine and switch in the new branch.
+* `git push origin` - push the new branch to remote repo.
 * `git diff origin/master`
 
 ## Let's Git with a scenario
