@@ -1,4 +1,4 @@
-## [Mahout Cooccurrence Recommenders](http://mahout.apache.org/docs/0.13.1-SNAPSHOT/tutorials/intro-cooccurrence-spark/)
+## [Mahout Cooccurrence Recommenders](https://mahout.apache.org/docs/latest/algorithms/reccomenders/)
 * [Log-Likelihood Ratio](https://docs.google.com/spreadsheets/d/1BLcoHSxZ_D2xe6tvgJ4LD0ZxgRtOAZrMLcmHirWF9uA/edit?usp=sharing)
 ## Reference
 * [LogLikelihood.java](https://github.com/apache/mahout/blob/master/math/src/main/java/org/apache/mahout/math/stats/LogLikelihood.java)
