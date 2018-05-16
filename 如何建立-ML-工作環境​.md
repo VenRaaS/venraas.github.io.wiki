@@ -1,1 +1,1 @@
-## [如何建立 Machine Learning 工作環境​](https://onedrive.live.com/view.aspx?resid=E7602F3633AC429E!104184&ithint=file%2cpptx&app=PowerPoint&authkey=!AK_Zeyjxue80Fbo), by @robinsu
+## [如何建立 Machine Learning 工作環境​](https://onedrive.live.com/view.aspx?resid=E7602F3633AC429E!104184&ithint=file%2cpptx&app=PowerPoint&authkey=!AK_Zeyjxue80Fbo), by [@robinsu](https://github.com/robinsu)
