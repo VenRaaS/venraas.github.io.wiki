@@ -59,3 +59,4 @@ Merge *master/dev* branches and Solve conflict
 * [Reset, Checkout, and Revert](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
 * [Got 15 minutes and want to learn Git](https://try.github.io/levels/1/challenges/1)
 * [Top 5 Free Courses to Learn Git and Github](https://hackernoon.com/top-5-free-courses-to-learn-git-and-github-best-of-lot-2f394c6533b0)
+
