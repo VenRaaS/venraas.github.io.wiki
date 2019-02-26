@@ -19,19 +19,19 @@
 * **origin** is a name commonly given to the main remote. remote is another repository that you can pull from and push to. Usually it's on some server, like github.
 
 ## [Quick command tips](https://venraas.gitbooks.io/wiki/content/git.html)
-* `git status`
-* `git add ${FILENAME}`
-* `git commit`
-* `git push`
-* `git log -${N} --oneline`
-* `git branch`
+`git status`
+`git add ${FILENAME}`
+`git commit`
+`git push`
+`git log -${N} --oneline`
+`git branch`
 ### sync a file from the specific branch (${BRANCH})
-* `git checkout ${BRANCH} -- ${PATH_TO_FILE}`
+`git checkout ${BRANCH} -- ${PATH_TO_FILE}`
 ### create the branch `v1.0` on your local machine and switch in the new branch
-* `git checkout -b 'v1.0'`
+`git checkout -b 'v1.0'`
 ### push the new branch to remote repo
-* `git push -u origin ${BRANCH}`
-* `git diff origin/master`
+`git push -u origin ${BRANCH}`
+`git diff origin/master`
 ### compare the ${FILEPATH} between local branch and remote master branch
 `git diff origin/master -- ${FILEPATH}`
 ### unset global user name and user email
