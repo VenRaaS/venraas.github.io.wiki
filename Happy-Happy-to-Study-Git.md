@@ -25,6 +25,7 @@
 * `git push`
 * `git log -${N} --oneline`
 * `git branch`
+### sync a file from the specific branch (${BRANCH})
 * `git checkout ${BRANCH} -- ${PATH_TO_FILE}`
 ### create the branch `v1.0` on your local machine and switch in the new branch
 * `git checkout -b 'v1.0'`
