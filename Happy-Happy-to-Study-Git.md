@@ -25,11 +25,17 @@
 * `git push`
 * `git log -${N} --oneline`
 * `git branch`
-* `git checkout ${BRANCH} -- ${PATH_TO_FILE}` - sync a file from the specific branch (${BRANCH})
-* `git checkout -b 'v1.0'` - create the branch `v1.0` on your local machine and switch in the new branch.
-* `git push -u origin ${BRANCH}` - push the new branch to remote repo.
+* `git checkout ${BRANCH} -- ${PATH_TO_FILE}`
+### create the branch `v1.0` on your local machine and switch in the new branch
+* `git checkout -b 'v1.0'`
+### push the new branch to remote repo
+* `git push -u origin ${BRANCH}`
 * `git diff origin/master`
-* `git diff origin/master -- ${FILEPATH}` - compare the ${FILEPATH} between local branch and remote master branch
+### compare the ${FILEPATH} between local branch and remote master branch
+`git diff origin/master -- ${FILEPATH}`
+### unset global user name and user email
+`git config --global --unset-all user.name`  
+`git config --global --unset-all user.email`
 
 ## Let's Git with a scenario
 1.   Initial commit
