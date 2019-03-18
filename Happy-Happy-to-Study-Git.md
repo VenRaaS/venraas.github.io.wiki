@@ -30,7 +30,7 @@
 ### create the branch `v1.0` on your local machine and switch in the new branch
 `git checkout -b 'v1.0'`
 ### push the new branch to remote repo
-`git push -u origin ${BRANCH}`
+`git push -u origin ${BRANCH}`  
 `git diff origin/master`
 ### compare the ${FILEPATH} between local branch and remote master branch
 `git diff origin/master -- ${FILEPATH}`
