@@ -38,7 +38,7 @@
 `git config --global --unset-all user.name`  
 `git config --global --unset-all user.email`
 
-### commit code as a different user
+### [commit code as a different user](https://stackoverflow.com/questions/3696938/how-do-you-commit-code-as-a-different-user)
 #### config user name and email
 * config user name and email in every commit command  
 `git -c user.name='UserName' -c user.email='UserMail@email.com' commit -m "Custom message"`
@@ -52,7 +52,7 @@
 ``` 
 usage: `git commit-a -m "commit message"`
 
-#### specify author
+#### [specify author](https://stackoverflow.com/questions/11579311/git-commit-as-different-user-without-email-or-only-email)
 `git --author='UserName <User@email.com>'`
 `git --author='UserName <>'` without email
 
