@@ -38,6 +38,25 @@
 `git config --global --unset-all user.name`  
 `git config --global --unset-all user.email`
 
+### commit code as a different user
+#### config user name and email
+* config user name and email in every commit command  
+`git -c user.name='UserName' -c user.email='UserMail@email.com' commit -m "Custom message"`
+
+* config commit user name and email within `.git/config`   
+```
+...
+[alias]
+  commit-a = -c user.name='A Name' -c user.email='A@email.com' commit
+  commit-b = -c user.name='B Name' -c user.email='B@email.com' commit
+``` 
+usage: `git commit-a -m "commit message"`
+
+#### specify author
+`git --author='UserName <User@email.com>'`
+`git --author='UserName <>'` without email
+
+
 ## Let's Git with a scenario
 1.   Initial commit
 
